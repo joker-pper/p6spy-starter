@@ -25,6 +25,7 @@
 | 4.x | [![Maven Central](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Frepo1.maven.org%2Fmaven2%2Fio%2Fgithub%2Fjoker-pper%2Fp6spy-starter%2Fmaven-metadata.xml&query=concat('v'%2C%20%2F%2F*%2Fversion%5Bstarts-with(text()%2C%20'4.')%5D%5Blast()%5D)&label=4.x-latest)](https://search.maven.org/search?q=io.github.joker-pper:p6spy-starter) |
 
 > 💡 **版本对照声明**：SpringBoot 2.x 配套使用 p6spy-starter `2.xxx` 系列版本；SpringBoot 3.x 配套使用 p6spy-starter `3.xxx` 系列版本；SpringBoot 4.x 配套使用 p6spy-starter `4.xxx` 系列版本，请选择和你 SpringBoot 大版本匹配的 starter 版本。
+> 
 > ⚠️ 上表为 Maven Central 正式发布版本；**快照版本（Snapshot）为开发迭代版本，不保证稳定性，仅用于预览、测试新功能，禁止用于生产环境**。 如需引入快照版本，添加下面 Sonatype 快照仓库配置。
 
 ### 👉 Maven Sonatype 快照仓库配置（pom.xml）

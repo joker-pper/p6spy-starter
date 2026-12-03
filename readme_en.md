@@ -25,6 +25,7 @@
 | 4.x | [![Maven Central](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Frepo1.maven.org%2Fmaven2%2Fio%2Fgithub%2Fjoker-pper%2Fp6spy-starter%2Fmaven-metadata.xml&query=concat('v'%2C%20%2F%2F*%2Fversion%5Bstarts-with(text()%2C%20'4.')%5D%5Blast()%5D)&label=4.x-latest)](https://search.maven.org/search?q=io.github.joker-pper:p6spy-starter) |
 
 > 💡 **Version Compatibility Note**: SpringBoot 2.x uses the `2.xxx` series of p6spy-starter; SpringBoot 3.x uses the `3.xxx` series of p6spy-starter; SpringBoot 4.x uses the `4.xxx` series of p6spy-starter. Please select the starter version that matches your SpringBoot major version.
+> 
 > ⚠️ The table above lists official releases from Maven Central. **Snapshot versions are iterative development builds with no stability guarantee. They are only for previewing and testing new features and MUST NOT be used in production environments**. If you need to import a snapshot version, add the Sonatype Snapshot repository configuration below.
 
 ### 👉 Maven Sonatype Snapshot Repository Configuration (pom.xml)
